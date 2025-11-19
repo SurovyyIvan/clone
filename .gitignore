@@ -1,0 +1,40 @@
+.env
+*.json
+service-account-key.json
+db/*.sqlite
+.xlsx
+*.jsonl
+test.py
+
+# Google Calendar token
+token.pickle
+
+# Standard Python .gitignore components
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.log
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+*.rej
+*~*
+*.DS_Store
+*.idea/
+*.vscode/
+*.env
+*.venv/
+venv/
+*.sqlite
+test.py
+# Data directory
+data/
+jobs.sqlite-shm
+jobs.sqlite-wal

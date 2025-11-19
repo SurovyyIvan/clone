@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - SHEETS_SPREADSHEET_ID=${SHEETS_SPREADSHEET_ID}
+      - SHEETS_STUDENTS_SHEET=${SHEETS_STUDENTS_SHEET}
+      - SHEETS_MASTER_LOG_SHEET=${SHEETS_MASTER_LOG_SHEET}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - APScheduler_DB_PATH=${APScheduler_DB_PATH}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - SERVICE_ACCOUNT_KEY=${SERVICE_ACCOUNT_KEY}
+    volumes:
+      - ./data:/app/data
+      - ./credentials:/app/credentials
+    restart: unless-stopped
